@@ -1,0 +1,103 @@
+/* ===========================
+   Main Welcome Section
+=========================== */
+.welcome-section {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Background Video */
+.video-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Overlay */
+.welcome-overlay {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4); /* Soft dark overlay */
+  padding: 0 20px;
+}
+
+/* Tagline */
+.tagline {
+  font-size: 5rem;
+  font-weight: 800;
+  max-width: 90%;
+  margin-bottom: 30px;
+  line-height: 1.3;
+
+  /* Gradient text */
+  background: linear-gradient(180deg, #d1ecec, #1194e0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* Optional: For Firefox */
+  background-clip: text;
+  color: transparent;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+/* Primary Button Style */
+.primary-btn {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: 1px solid white;
+}
+
+.primary-btn:hover {
+  background: #2980b9;
+}
+
+/* Secondary Button Style */
+.secondary-btn {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: 1px solid white;
+}
+
+.secondary-btn:hover {
+  background: #2980b9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tagline {
+    font-size: 2rem;
+  }
+
+  .button-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
